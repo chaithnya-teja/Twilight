@@ -2,10 +2,8 @@ export const menuItems = {
 maggie: [
   { id: 1, name: 'Veg Maggie', price: 59, type: 'veg' },
   { id: 2, name: 'Burnt Garlic Veg Maggie', price: 69, type: 'veg' },
-
   { id: 4, name: 'Egg Maggie', price: 69, type: 'egg' },
   { id: 5, name: 'Burnt Garlic Egg Maggie', price: 79, type: 'egg' },
-
   { id: 7, name: 'Chicken Maggie', price: 89, type: 'nonveg' },
   { id: 8, name: 'Burnt Garlic Chicken Maggie', price: 99, type: 'nonveg' }
 ],
@@ -51,5 +49,24 @@ maggie: [
     { id: 34, name: 'Cocktail Chicken Burger', price: 79, type: 'nonveg' }
   ],
 
+  special: [
+    { id: 100, name: 'Nuggets (7pc)', price: 69, type: 'veg' },
+    { id: 101, name: 'Cheese Balls (6pc)', price: 79, type: 'veg' },
+    { id: 102, name: 'Fingers (6pc)', price: 69, type: 'veg' },
+    { id: 103, name: 'Popcorn (100gms)', price: 49, type: 'veg' },
+    { id: 104, name: 'Chicken Wings (3pc)', price: 89, type: 'nonveg' },
+    { id: 105, name: 'Chicken Strips (3pc)', price: 99, type: 'nonveg' },
+    { id: 106, name: 'Chicken Crispers', price: 99, type: 'nonveg' },
+    { id: 107, name: 'Chicken Kurkure Momos (6pc)', price: 139, type: 'nonveg' },
+    { id: 108, name: 'Corn & Cheese Kurkure Momos (6pc)', price: 169, type: 'veg' },
+    { id: 109, name: 'Bread Omelet', price: 59, type: 'veg' },
+    { id: 110, name: 'Onion Rings (6pc)', price: 59, type: 'veg' },
+    { id: 111, name: 'Crispy Corn', price: 89, type: 'veg' },
+    { id: 112, name: 'Retro Egg', price: 89, type: 'egg' },
+    { id: 113, name: 'Crispy Veg', price: 79, type: 'veg' },
+    { id: 114, name: 'Honey Chilli Potato', price: 89, type: 'veg' },
+    { id: 115, name: 'Choco Lava Cake', price: 89, type: 'veg' },
+    { id: 116, name: 'Chocolate Brownie', price: 49, type: 'veg' }
+  ]
 };
 

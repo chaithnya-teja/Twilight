@@ -4,7 +4,8 @@ export const categories = [
   { name: 'Pastas', key: 'pastas', emoji: '🍝', link: '/pastas', image: '🍝' },
   { name: 'Sandwiches', key: 'sandwiches', emoji: '🥪', link: '/sandwiches', image: '🥪' },
   { name: 'Snacks', key: 'snacks', emoji: '🍿', link: '/snacks', image: '🍿' },
-  { name: 'Lollipops', key: 'lollipops', emoji: '🍡', link: '/lollipops', image: '🍡' },
+  { name: 'Lollipops', key: 'lollipops', emoji: '🍗', link: '/lollipops', image: '🍗' },
   { name: 'Burgers', key: 'burgers', emoji: '🍔', link: '/burgers', image: '🍔' },
-  { name: 'Frankies', key: 'frankies', emoji: '🌮', link: '/frankies', image: '🌮' }
+  { name: 'Frankies', key: 'frankies', emoji: '🌮', link: '/frankies', image: '🌮' },
+  { name: 'Special Menu', key: 'special', emoji: '⭐', link: '/special-menu', image: '⭐' }
 ];

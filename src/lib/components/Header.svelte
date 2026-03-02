@@ -12,7 +12,7 @@
   }
 </script>
 
-<nav class="fixed w-full top-0 left-0 z-50 p-2 flex justify-between items-center bg-white md:bg-transparent md:static">
+<nav class="fixed w-full top-0 left-0 z-50 p-2 flex justify-between items-center bg-white">
   <a href="/">
     <img src={logo} alt="logo" class="w-20 object-cover" />
   </a>
