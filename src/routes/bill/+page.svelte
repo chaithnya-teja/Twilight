@@ -1,9 +1,10 @@
 <script>
   import { cart, clearCart } from '$lib/stores/cart';
   import { sales } from '$lib/stores/sales';
+  import leftarrow from '$lib/assets/icons/left-arrow.png'
 
   const date = new Date();
-  const orderNo = Math.floor(Math.random() * 100000);
+const orderNo = `TW-${Date.now().toString().slice(-6)}`;
 
   $: total = $cart.reduce((s, ci) => s + ci.item.price * ci.qty, 0);
 
@@ -13,6 +14,20 @@
     clearCart();
   }
 </script>
+<div class="button-back-container p-5">
+  <button
+  on:click={() => history.back()}
+  class="group mb-6 flex items-center gap-2 px-5 py-2 rounded-full
+         bg-white border border-gray-200 shadow-md
+         hover:shadow-xl hover:-translate-y-1
+         transition-all duration-300">
+
+  <img src={leftarrow} alt="Back"
+       class="w-4 h-4 transition-transform duration-300 group-hover:-translate-x-1" />
+
+  <span class="font-semibold text-gray-700">Go Back</span>
+</button></div>
+
 
 <div class="receipt">
   <h1 class="title">TWILIGHT RESTAURANT</h1>
@@ -111,6 +126,11 @@ hr {
 
   .print-btn {
     display: none;
+  }
+
+  /* Hide page header/back-button container when printing */
+  .button-back-container {
+    display: none !important;
   }
 }
 </style>

@@ -5,7 +5,7 @@
     { name: 'Pastas', key: 'pastas', emoji: '🍝', link: '/pastas' },
     { name: 'Sandwiches', key: 'sandwiches', emoji: '🥪', link: '/sandwiches' },
     { name: 'Snacks', key: 'snacks', emoji: '🍿', link: '/snacks' },
-    { name: 'Lollipops', key: 'lollipops', emoji: ' 🍡', link: '/lollipops' },
+    { name: 'Lollipops', key: 'lollipops', emoji: ' 🍗', link: '/lollipops' },
     { name: 'Burgers', key: 'burgers', emoji: '🍔', link: '/burgers' },
     { name: 'Frankies', key: 'frankies', emoji: '🌮', link: '/frankies' }
   ];
@@ -49,7 +49,7 @@
   </div>
 {:else}
   <!-- Desktop Sidebar -->
-  <div class="hidden md:block w-64 bg-gray-100 p-4 space-y-2">
+<div class="fixed hidden md:block left-0 top-14 w-64 bg-gray-100 p-4 space-y-2 h-[calc(100vh-3.5rem)] overflow-y-auto z-30">
     {#each categories as cat}
       <a
         href={cat.link}
