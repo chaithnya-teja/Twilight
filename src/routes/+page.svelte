@@ -64,7 +64,7 @@
       </p>
 
       <button
-        on:click={() => goto('/menu')}
+        on:click={() => goto('/special-menu')}
         class="mt-8 px-7 py-3 bg-red-500 text-white rounded-full font-semibold
                shadow-xl transition transform hover:scale-110 hover:bg-red-600"
       >
